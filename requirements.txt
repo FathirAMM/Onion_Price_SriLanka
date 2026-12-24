@@ -1,2 +1,6 @@
-plotly==5.18.0
-pandas==1.3.3
+streamlit>=1.40
+pandas>=2.2
+plotly>=5.18
+# Only for update_data.py (downloading new reports):
+requests>=2.31
+PyMuPDF>=1.24
